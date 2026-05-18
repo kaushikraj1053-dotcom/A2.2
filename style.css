@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+nav{
+    height: 10%;
+    width: 100%;
+    background-color:black;
+}
+h1{
+    height: 100%;
+    font-size: 200;
+    font-weight: 600;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration-line: underline;
+}
+
+main{
+    height: 45%;
+    width: 100%;
+    background-color: black;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box1{
+    height: 100%;
+    width: 22%;
+    background-color: black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.box1 img{
+    height: 70%;
+    position: relative;
+    margin-left: 15px;
+}
+.box1 h3{
+    display: flex;
+    justify-content: center;
+}
+.box1 p{
+    color: white;
+    font-size: 18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.juice-price1{
+    color: orange;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.box2{
+    height: 100%;
+    width: 22%;
+    background-color: black;
+    margin: 10px;
+    border-radius: 15px;
+    color: white;
+}
+.box2 img{
+    height: 70%;
+    position: relative;
+    margin-left: 100px;
+    border-radius: 50px;
+}
+.box2 h3{
+    display: flex;
+    justify-content: center;
+}
+.box2 p{
+    color: white;
+    font-size: 18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.juice-price2{
+    color: orange;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.box3{
+    height: 100%;
+    width: 22%;
+    background-color:black;
+    margin: 10px;
+    border-radius: 15px;
+}
+.box3 img{
+    height: 70%;
+    position: relative;
+    margin-left: 100px;
+}
+.box3 h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.box3 p{
+    color: white;
+    font-size: 18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.juice-price3{
+    color: orange;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.box4{
+    height: 100%;
+    width: 22%;
+    background-color: black;
+    margin: 10px;
+    border-radius: 15px;
+    color: white;
+}
+.box4 img{
+    height: 70%;
+    position: relative;
+    margin-left: 100px;
+}
+.box4 h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.box4 p{
+    color: white;
+    font-size: 18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.juice-price4{
+    color: orange;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+section{
+    height: 35%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+}
+.box5{
+    height: 100%;
+    width: 25%;
+    background-color: purple;
+    border-radius: 10px;
+}
+.box5 img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+.box6{
+    height: 100%;
+    width: 75%;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+}
+.box6 .special{
+    padding: 20px;
+    color:orange;
+}
+.box6 h2{
+    margin-left:30px ;
+}
+.box6 p{
+    margin-left: 30px;
+    margin-top: 10px;
+    font-size: 14;
+}
+.box6 button{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+button{
+    display: flex;
+    justify-content: end;
+    border-color: orange;
+    border-radius: 10px;
+    color: white;
+    padding: 10px; ;
+    background-color: black;
+}
+footer{
+    height: 10%;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+footer ul{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+footer .social{
+    display: flex;
+    justify-content:center;
+    gap: 10px;
+}
+img{
+    height: 20px;
+    display: flex;
+    justify-content: center;
+}
